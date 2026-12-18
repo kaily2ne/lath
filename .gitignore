@@ -1,0 +1,14 @@
+# Obsidian workspace state (device-specific, noisy diffs)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary / swap files
+*.tmp
+*.swp
+*~
